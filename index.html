@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Salch Papas - Menú</title>
+    <style>
+        /* Colores del restaurante basados en el PDF */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background-color: #1A1A1A; /* Fondo negro */
+            font-family: Arial, sans-serif;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            min-height: 100vh;
+        }
+
+        /* Mensaje de bienvenida */
+        .banner {
+            background-color: #FFD700; /* Amarillo mostaza */
+            color: #1A1A1A; /* Texto negro */
+            width: 100%;
+            text-align: center;
+            padding: 1.5rem 1rem;
+            border-bottom: 5px solid #E63946; /* Borde rojo */
+        }
+
+        .banner h1 {
+            font-size: clamp(1.8rem, 6vw, 3.2rem);
+            margin: 0;
+            text-transform: uppercase;
+            font-weight: 900;
+            letter-spacing: 1px;
+        }
+
+        .banner p {
+            font-size: clamp(1rem, 3vw, 1.4rem);
+            margin: 0.3rem 0 0 0;
+            font-weight: bold;
+        }
+
+        .banner .sub {
+            font-size: clamp(0.8rem, 2.2vw, 1rem);
+            margin-top: 0.3rem;
+            opacity: 0.9;
+        }
+
+        /* Contenedor de la imagen del menú */
+        .menu-container {
+            width: 100%;
+            max-width: 1200px;
+            padding: 1.5rem 1rem;
+            display: flex;
+            justify-content: center;
+            flex: 1;
+        }
+
+        .menu-container img {
+            width: 100%;
+            height: auto;
+            max-width: 100%;
+            border-radius: 12px;
+            box-shadow: 0 0 30px rgba(255, 215, 0, 0.25);
+            transition: box-shadow 0.3s ease;
+            display: block;
+            /* Para que la imagen se escale correctamente en móviles */
+            object-fit: contain;
+        }
+
+        /* Pie de página */
+        footer {
+            color: #888;
+            padding: 1.2rem 1rem;
+            font-size: clamp(0.8rem, 2vw, 1rem);
+            text-align: center;
+            width: 100%;
+            border-top: 1px solid #333;
+            background-color: #111;
+        }
+
+        /* Ajustes extra para pantallas muy pequeñas */
+        @media (max-width: 480px) {
+            .banner {
+                padding: 1rem 0.8rem;
+            }
+            .banner h1 {
+                font-size: 1.8rem;
+            }
+            .menu-container {
+                padding: 0.8rem 0.8rem;
+            }
+        }
+
+        /* Para tabletas y pantallas medianas */
+        @media (min-width: 768px) and (max-width: 1024px) {
+            .menu-container {
+                padding: 1.5rem 2rem;
+            }
+        }
+
+        /* Pantallas grandes */
+        @media (min-width: 1200px) {
+            .menu-container {
+                padding: 2rem;
+            }
+            .menu-container img {
+                border-radius: 16px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+
+    <header class="banner">
+        <h1>🔥 Salchi Paperia DC 🔥</h1>
+        <p>¡Explora nuestro menú y elige tu favorita</p>
+        <p class="sub">Salchipapas, hamburguesas, perros y más...</p>
+    </header>
+
+    <div class="menu-container">
+        <img src="/assets/carta1.jpg" alt="Menú completo de Salch Papas">
+    </div>
+     <div class="menu-container">
+        <img src="/assets/carta2.jpg" alt="Menú completo de Salch Papas">
+    </div>
+
+    <footer>
+        <p>📍 Salchi Paperia DC - El sabor que te enamora</p>
+    </footer>
+
+</body>
+</html>
